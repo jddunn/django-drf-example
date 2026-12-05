@@ -1,5 +1,5 @@
 Django==6.0
-djangorestframework==3.16.1
+djangorestframework==3.18.2
 asgiref==3.9.1
 sqlparse==0.5.3
 tzdata==2024.2
